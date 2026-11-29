@@ -3,7 +3,7 @@ set -euo pipefail
 
 target="${1:?Usage: strip-sites.sh <target>}"
 
-sites=("nest" "main")
+sites=("nest" "main" "newnb")
 
 for site in "${sites[@]}"; do
     if [[ "$target" == "$site-"* ]]; then
