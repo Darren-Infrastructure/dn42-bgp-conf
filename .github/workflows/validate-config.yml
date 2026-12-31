@@ -51,13 +51,6 @@ jobs:
             }
             echo "::notice title=Workflow suplemented ::All needed variable files has been copied"
             
-        - name: Copy ROA files to the correct place
-          run: |
-            cp -r /etc/bird/roa/* $GITHUB_WORKSPACE/roa || {
-              echo "::error title=Workflow suplementation failure ::Failed to copy ROA files for validation"
-              exit 1
-            }
-            echo "::notice title=Workflow suplemented ::All ROA files has been copied"
 
         - name: Remove self ibgp file
           run: |
